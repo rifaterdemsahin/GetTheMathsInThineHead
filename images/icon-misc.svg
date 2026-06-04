@@ -1,0 +1,10 @@
+<svg viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pencil writing on ruled paper feel -->
+  <rect x="10" y="12" width="70" height="66" rx="6" fill="#fffbe6" stroke="#f0a500" stroke-width="2"/>
+  <!-- Ruled lines -->
+  <line x1="20" y1="30" x2="70" y2="30" stroke="#f0d580" stroke-width="1.2"/>
+  <line x1="20" y1="45" x2="70" y2="45" stroke="#f0d580" stroke-width="1.2"/>
+  <line x1="20" y1="60" x2="70" y2="60" stroke="#f0d580" stroke-width="1.2"/>
+  <!-- Question mark -->
+  <text x="45" y="62" text-anchor="middle" font-family="serif" font-size="42" fill="#f0a500" font-weight="bold">?</text>
+</svg>
