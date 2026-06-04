@@ -124,36 +124,59 @@ body {
 
 .toolbar {
     background-color: dodgerblue;
-    padding: 25px;
+    padding: 0 20px;
     position: fixed;
     top: 0;
     width: 100%;
-    overflow: hidden;
-    z-index: 1;
+    height: 60px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+}
 
-    :hover {
-        background-color: gainsboro;
-    }
+.site-title {
+    color: white;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    transition: background-color 0.15s;
+}
 
-    :active {
-        background-color: darkgrey;
-    }
+.site-title:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
 
-    button {
-        display: flex;
-        padding: 15px;
-        border: 0px;
-        align-items: center;
+.nav-links {
+    display: flex;
+    gap: 4px;
+}
 
-        i {
-            font-size: large;
-            margin-right: 10px;
-        }
-    }
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: background-color 0.15s;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link.active {
+    background-color: rgba(255, 255, 255, 0.3);
+    font-weight: 600;
 }
 
 .main-page {
-    margin: 150px 10px 10px 10px;
+    margin: 80px 10px 20px 10px;
 }
 
 .lets-go-button {

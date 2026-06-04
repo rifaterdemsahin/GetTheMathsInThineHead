@@ -4,24 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/3f354fb518.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="/style.css">
-    <title>Radians-degrees conversion practice</title>
+    <script src="../nav.js" defer></script>
+    <script src="practice.js" defer></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="practice.css">
+    <title>Radians Practice — GTMITH</title>
 </head>
 
 <body>
-    <div class="toolbar">
-        <button type="button" onclick="window.location.href='/'"><i class="fa-solid fa-house"></i> Home</button>
-    </div>
+    <div class="toolbar"></div>
     <div class="main-page">
-        <h1 class="page-title">Radians-Degrees conversion practice</h1>
-        <div class="reference-section">
-            <h2 class="reference-title">Reference: Unit Circle</h2>
-            <img src="/images/unit-circle.svg" class="unit-circle-diagram" alt="Unit circle showing all key angles in degrees and radians">
-            <p class="reference-caption">
-                <strong>Black</strong> = degrees &nbsp;|&nbsp; <span style="color:#4a90e2"><strong>Blue</strong></span> = radians &nbsp;|&nbsp; Red arc = counter-clockwise (positive direction)
-            </p>
+        <h1 class="page-title">Radians ↔ Degrees</h1>
+
+        <!-- Mode selector -->
+        <div class="mode-selector" id="modeSelector">
+            <button class="mode-btn active" data-mode="mixed">Mixed</button>
+            <button class="mode-btn" data-mode="toRad">° → rad</button>
+            <button class="mode-btn" data-mode="toDeg">rad → °</button>
         </div>
+
+        <!-- Practice card -->
+        <div class="practice-card" id="practiceCard">
+            <div class="question-label" id="questionLabel">Convert:</div>
+            <div class="question-value" id="questionValue">—</div>
+            <input type="text" class="answer-input" id="answerInput" placeholder="your answer" autocomplete="off" autocorrect="off" spellcheck="false">
+            <div class="feedback" id="feedback"></div>
+            <button class="check-btn" id="checkBtn">Check</button>
+            <button class="next-btn" id="nextBtn" style="display:none">Next →</button>
+        </div>
+
+        <!-- Score -->
+        <div class="score-row" id="scoreRow">
+            <span id="scoreText">0 / 0</span>
+            <button class="reset-btn" id="resetBtn">Reset</button>
+        </div>
+
+        <!-- Reference (collapsible) -->
+        <details class="reference-section">
+            <summary class="reference-title">Unit Circle reference</summary>
+            <img src="../images/unit-circle.svg" class="unit-circle-diagram" alt="Unit circle">
+            <p class="reference-caption">
+                <strong>Black</strong> = degrees &nbsp;|&nbsp;
+                <span style="color:#4a90e2"><strong>Blue</strong></span> = radians
+            </p>
+        </details>
     </div>
 </body>
 
